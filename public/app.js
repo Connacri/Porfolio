@@ -6,7 +6,7 @@
     'pink', 'blue', 'paper', 'green', 'orange', 'paper',
     'pink', 'green', 'blue', 'orange', 'pink', 'paper', 'blue'
   ];
-  var INTRO_MARKS = ['M', '✳', 'K', 'O', '/', '01', '+', '02', '≋', '03', '•', '×', '!'];
+  var INTRO_MARKS = ['R', '✳', 'G', 'F', '/', '58', '+', '02', '≋', 'DZ', '•', '×', '!'];
   var COL_GROUPS = [
     [0, 1],
     [2, 3, 4],
@@ -152,12 +152,12 @@
     if (bigEl && data.profile.firstName && data.profile.lastName) {
       bigEl.textContent = '';
       bigEl.appendChild(document.createTextNode(data.profile.firstName));
-      bigEl.appendChild(document.createElement('br'));
-      bigEl.appendChild(document.createTextNode(data.profile.lastName));
       var burst = document.createElement('span');
       burst.className = 'burst';
       burst.setAttribute('aria-hidden', 'true');
       bigEl.appendChild(burst);
+      bigEl.appendChild(document.createElement('br'));
+      bigEl.appendChild(document.createTextNode(data.profile.lastName));
     }
   }
 
@@ -166,8 +166,8 @@
     if (prefersReducedMotion()) return;
     var seen = false;
     try {
-      seen = window.sessionStorage.getItem('minaPrinted') === '1';
-      window.sessionStorage.setItem('minaPrinted', '1');
+      seen = window.sessionStorage.getItem('ramziPrinted') === '1';
+      window.sessionStorage.setItem('ramziPrinted', '1');
     } catch (e) {
       seen = false;
     }
@@ -288,7 +288,7 @@
       p.classList.remove('is-step');
     });
     if (activePlayBtn) {
-      activePlayBtn.textContent = 'Play';
+      activePlayBtn.textContent = 'Lire';
       activePlayBtn.setAttribute('aria-pressed', 'false');
     }
   }
@@ -541,7 +541,7 @@
             pad.type = 'button';
             pad.className = 'pad';
             pad.textContent = String(idx + 1);
-            pad.setAttribute('aria-label', 'Step ' + (idx + 1));
+            pad.setAttribute('aria-label', 'Pas ' + (idx + 1));
             pad.setAttribute('aria-pressed', tapeSteps[idx] ? 'true' : 'false');
             pad.addEventListener('click', function () {
               tapeSteps[idx] = !tapeSteps[idx];
@@ -559,7 +559,7 @@
         var playBtn = document.createElement('button');
         playBtn.type = 'button';
         playBtn.className = 'pill';
-        playBtn.textContent = tapePlaying ? 'Stop' : 'Play';
+        playBtn.textContent = tapePlaying ? 'Stop' : 'Lire';
         playBtn.setAttribute('aria-pressed', tapePlaying ? 'true' : 'false');
         playBtn.addEventListener('click', function () {
           if (tapePlaying) {
@@ -633,7 +633,7 @@
         var jBtn = document.createElement('button');
         jBtn.type = 'button';
         jBtn.className = 'pill';
-        jBtn.textContent = 'Jump';
+        jBtn.textContent = 'Sauter';
         jBtn.addEventListener('click', runJump);
         cell.appendChild(jBtn);
         return;
@@ -643,11 +643,11 @@
         var wrap = document.createElement('div');
         wrap.className = 'landings';
         wrap.setAttribute('role', 'group');
-        wrap.setAttribute('aria-label', 'Landing damping');
+        wrap.setAttribute('aria-label', 'Amorti à la réception');
         var opts = [
-          { label: 'Soft', d: 2 },
-          { label: 'Medium', d: 5 },
-          { label: 'Firm', d: 10 }
+          { label: 'Souple', d: 2 },
+          { label: 'Moyen', d: 5 },
+          { label: 'Ferme', d: 10 }
         ];
         var buttons = [];
         opts.forEach(function (opt) {
@@ -690,8 +690,8 @@
       incBtn.textContent = '+';
 
       if (block.kind === 'tempo') {
-        dec.setAttribute('aria-label', 'Decrease tempo');
-        incBtn.setAttribute('aria-label', 'Increase tempo');
+        dec.setAttribute('aria-label', 'Diminuer le tempo');
+        incBtn.setAttribute('aria-label', 'Augmenter le tempo');
         function syncTempo() {
           val.textContent = tapeBpm + ' bpm';
           dec.disabled = tapeBpm <= 70;
@@ -711,8 +711,8 @@
         });
         syncTempo();
       } else {
-        dec.setAttribute('aria-label', 'Decrease cycles');
-        incBtn.setAttribute('aria-label', 'Increase cycles');
+        dec.setAttribute('aria-label', 'Diminuer les cycles');
+        incBtn.setAttribute('aria-label', 'Augmenter les cycles');
         function formatCycles(v) {
           var sVal = Number(v.toFixed(1));
           return String(sVal) + ' cycles';
@@ -753,15 +753,31 @@
       var list = document.createElement('div');
       list.className = 'repo-list';
 
+      var curatedFallback = [
+        { name: 'LotusDate', language: 'Rust' },
+        { name: 'MultiProjects', language: 'Dart' },
+        { name: 'android-cli-agent', language: 'Rust' }
+      ];
+
+      function appendRepoLink(name, lang) {
+        var aLink = document.createElement('a');
+        aLink.className = 'ext';
+        aLink.href =
+          'https://github.com/' +
+          encodeURIComponent(username) +
+          '/' +
+          encodeURIComponent(name);
+        aLink.target = '_blank';
+        aLink.rel = 'noopener noreferrer';
+        aLink.textContent = lang ? name + ' · ' + lang : name;
+        list.appendChild(aLink);
+      }
+
       function renderFallback() {
         list.textContent = '';
-        var link = document.createElement('a');
-        link.className = 'ext';
-        link.href = 'https://github.com/' + encodeURIComponent(username);
-        link.target = '_blank';
-        link.rel = 'noopener noreferrer';
-        link.textContent = 'Visit GitHub';
-        list.appendChild(link);
+        curatedFallback.forEach(function (repo) {
+          appendRepoLink(repo.name, repo.language);
+        });
       }
 
       renderFallback();
@@ -773,7 +789,7 @@
       }
       var signal = githubAbort ? githubAbort.signal : undefined;
       window.fetch(
-        'https://api.github.com/users/' + encodeURIComponent(username) + '/repos?sort=updated&per_page=3',
+        'https://api.github.com/users/' + encodeURIComponent(username) + '/repos?sort=pushed&per_page=12',
         { signal: signal }
       )
         .then(function (res) {
@@ -783,25 +799,19 @@
         .then(function (repos) {
           if (!Array.isArray(repos) || repos.length === 0) return;
           if (!list.isConnected) return;
+          var skip = { 'Connacri': true, 'Connacri.github.io': true, 'Porfolio': true };
+          var filtered = repos.filter(function (repo) {
+            return repo && !repo.fork && typeof repo.name === 'string' && repo.name && !skip[repo.name] && repo.size > 0;
+          });
+          if (!filtered.length) return;
           list.textContent = '';
-          repos.slice(0, 3).forEach(function (repo) {
-            if (!repo || typeof repo.name !== 'string' || !repo.name) return;
-            var aLink = document.createElement('a');
-            aLink.className = 'ext';
-            aLink.href =
-              'https://github.com/' +
-              encodeURIComponent(username) +
-              '/' +
-              encodeURIComponent(repo.name);
-            aLink.target = '_blank';
-            aLink.rel = 'noopener noreferrer';
-            aLink.textContent = repo.name;
-            list.appendChild(aLink);
+          filtered.slice(0, 3).forEach(function (repo) {
+            appendRepoLink(repo.name, repo.language || '');
           });
           if (!list.firstChild) renderFallback();
         })
         .catch(function () {
-          /* Keep Visit GitHub fallback on network error, abort or rate limit. */
+          /* Keep curated fallback links on network error, abort or rate limit. */
         });
       return;
     }
@@ -812,7 +822,7 @@
       var textSpan = document.createElement('span');
       textSpan.className = 'field-label';
       if (block.kind === 'email') {
-        textSpan.textContent = 'Your email';
+        textSpan.textContent = 'Votre e-mail';
         var input = document.createElement('input');
         input.type = 'email';
         input.name = 'email';
@@ -828,7 +838,7 @@
         label.appendChild(textSpan);
         label.appendChild(input);
       } else {
-        textSpan.textContent = 'Project idea';
+        textSpan.textContent = 'Votre projet';
         var ta = document.createElement('textarea');
         ta.name = 'message';
         ta.required = true;
@@ -853,7 +863,7 @@
       subBtn.type = 'submit';
       subBtn.className = 'pill';
       subBtn.setAttribute('form', 'contact-form');
-      subBtn.textContent = emailAddr ? 'Write email' : 'Save draft';
+      subBtn.textContent = emailAddr ? 'Envoyer' : 'Enregistrer';
       cell.appendChild(subBtn);
       return;
     }
@@ -864,8 +874,8 @@
       stEl.setAttribute('aria-live', 'polite');
       var configured = configuredEmail();
       var initialMsg = configured
-        ? 'Review in your mail app before sending.'
-        : 'Demo only. A draft saves to your device.';
+        ? 'Ouvre votre messagerie avant envoi.'
+        : 'Mode démo : télécharge un brouillon.';
       stEl.textContent = draftStatus || initialMsg;
       ctxRefs.statusEl = stEl;
       cell.appendChild(stEl);
@@ -908,13 +918,13 @@
           return;
         }
         if (ms.value.trim().length === 0) {
-          ms.setCustomValidity('Please enter a project idea.');
+          ms.setCustomValidity('Veuillez décrire votre projet.');
           ms.reportValidity();
           ms.focus();
           return;
         }
         ms.setCustomValidity('');
-        var body = ms.value + '\n\nReply to ' + em.value;
+        var body = ms.value + '\n\nRépondre à : ' + em.value;
         var addr = configuredEmail();
         if (addr && /^[^\s@?&]+@[^\s@?&]+$/.test(addr)) {
           var addrParts = addr.split('@');
@@ -924,7 +934,7 @@
             '@' +
             encodeURIComponent(addrParts[1]) +
             '?subject=' +
-            encodeURIComponent('Project enquiry') +
+            encodeURIComponent('Contact projet — Portfolio') +
             '&body=' +
             encodeURIComponent(body);
           var link = document.createElement('a');
@@ -938,7 +948,7 @@
           var url = URL.createObjectURL(blob);
           var dl = document.createElement('a');
           dl.href = url;
-          dl.download = 'project-draft.txt';
+          dl.download = 'projet-brouillon.txt';
           dl.style.display = 'none';
           document.body.appendChild(dl);
           dl.click();
@@ -946,7 +956,7 @@
           window.setTimeout(function () {
             URL.revokeObjectURL(url);
           }, 1000);
-          draftStatus = 'Draft saved. Nothing sent.';
+          draftStatus = 'Brouillon enregistré.';
           if (st) st.textContent = draftStatus;
         }
       });
@@ -970,13 +980,13 @@
           closeBtn = document.createElement('button');
           closeBtn.type = 'button';
           closeBtn.className = 'pill' + (openedByKey ? ' is-key-focus' : '');
-          closeBtn.setAttribute('aria-label', 'Close and return to portfolio');
+          closeBtn.setAttribute('aria-label', 'Fermer et revenir au portfolio');
           var xSpan = document.createElement('span');
           xSpan.className = 'close-x';
           xSpan.setAttribute('aria-hidden', 'true');
           xSpan.textContent = '×';
           closeBtn.appendChild(xSpan);
-          closeBtn.appendChild(document.createTextNode('Close'));
+          closeBtn.appendChild(document.createTextNode('Fermer'));
           closeBtn.addEventListener('blur', function () {
             closeBtn.classList.remove('is-key-focus');
           });
@@ -1045,7 +1055,7 @@
     var backBtn = document.createElement('button');
     backBtn.type = 'button';
     backBtn.className = 'pager-btn';
-    backBtn.textContent = 'Back';
+    backBtn.textContent = 'Préc.';
 
     var countEl = document.createElement('span');
     countEl.className = 'pager-count';
@@ -1055,7 +1065,7 @@
     var nextBtn = document.createElement('button');
     nextBtn.type = 'button';
     nextBtn.className = 'pager-btn';
-    nextBtn.textContent = 'Next';
+    nextBtn.textContent = 'Suiv.';
 
     backBtn.addEventListener('click', function () {
       goPage(pageIndex - 1, backBtn, nextBtn);

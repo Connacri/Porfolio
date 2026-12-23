@@ -241,14 +241,15 @@ input, textarea, a {
 
 /* 0 intro */
 .intro-big {
-  font-size: min(45cqw, 34cqh);
+  font-size: min(30cqw, 30cqh);
+  line-height: 0.96;
 }
 
 .burst {
   display: inline-block;
-  width: 0.75em;
-  height: 0.75em;
-  margin-left: 0.1em;
+  width: 0.68em;
+  height: 0.68em;
+  margin-left: 0.12em;
   border-radius: 50%;
   vertical-align: baseline;
   background:
@@ -258,7 +259,7 @@ input, textarea, a {
 
 /* 2 craft */
 .tile--craft > span {
-  font-size: min(18.6cqw, 15.75cqh);
+  font-size: min(17cqw, 14.5cqh);
   line-height: 0.94;
   letter-spacing: -0.042em;
 }
@@ -405,8 +406,8 @@ input, textarea, a {
 
 /* 12 hello */
 .hello-big {
-  font-size: min(34.7cqw, 34cqh);
-  line-height: 1.04;
+  font-size: min(29cqw, 31cqh);
+  line-height: 1.02;
 }
 
 /* Hover-capable pointer transitions only */
@@ -629,11 +630,16 @@ input, textarea, a {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 0.45em;
+  gap: 0.35em;
 }
 
 .repo-list .ext {
   max-width: 100%;
+  font-size: clamp(10px, min(7.2cqw, 11cqh), 20px);
+  padding: 0.35em 0.75em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* Pocket Tape pads */

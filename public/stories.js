@@ -1,315 +1,311 @@
-/* Editable portfolio profile, stories and supporting tile blocks. */
+/* Profil, articles et tuiles de support — généré à partir de https://github.com/Connacri */
 window.PORTFOLIO_DATA = {
   profile: {
-    name: 'Mina Ko',
-    firstName: 'MINA',
-    lastName: 'KO',
-    location: 'London, UK',
-    timeZone: 'Europe/London',
-    jobTitle: 'Software engineer',
-    knowsAbout: ['Web Audio', 'Rust', 'TypeScript', 'Motion design'],
-    /* Optional integrations: leave blank for default demo mode. */
-    githubUsername: '',
-    contactEmail: ''
+    name: 'S.M. Ramzi Guedouar',
+    firstName: 'RAMZI',
+    lastName: 'GUEDOUAR',
+    location: 'Oran, DZ',
+    timeZone: 'Africa/Algiers',
+    jobTitle: 'Fondateur Forslog SARL · Flutter, TypeScript & Rust',
+    knowsAbout: ['Flutter', 'Dart', 'TypeScript', 'Rust', 'Firebase Firestore', 'Supabase', 'ObjectBox', 'WebRTC', 'CCTV'],
+    githubUsername: 'Connacri',
+    contactEmail: 'ramzi.guedouar@gmail.com'
   },
 
   stories: {
     intro: {
       article: [
-        'I’m the developer teams call when an interface looks sharp yet still feels slightly off the beat.',
-        'I work solo out of East London. Most days I sit between a designer’s rough sketch, a player’s stubborn complaint and an ageing laptop struggling to keep a browser smooth.',
-        'A percussionist once admitted she kept eyeing the start button just to confirm her tap had registered. Now I test by asking people to run a pattern, look away and tweak it blind.',
-        'If you’re sizing me up for a build, open Pocket Tape first. Play a rhythm, read how the scheduler avoids drift and inspect the trade-off. Experience outlines the bigger products I’ve shipped.'
+        'Je conçois des applications terrain qui tiennent la route même quand le réseau coupe — du POS de caisse à la planification hospitalière, jusqu’au P2P chiffré en Rust.',
+        'Basé à Bir El Djir (Oran), je dirige Forslog SARL depuis 2013 : ingénierie cybernétique, vidéosurveillance CCTV, contrôle d’accès, télécoms et développement logiciel cross-platform.',
+        'Sur GitHub (@Connacri), j’entretiens 58 dépôts publics — dont 51 projets propres — mêlant Flutter/Dart, TypeScript (React 19, Vite, PWA) et Rust (Tauri v2, libp2p, CLI Android).',
+        'Commencez par Projets clés pour explorer LotusDate, MultiProjects et MARKETPOS, ouvrez GitHub pour les derniers dépôts en direct, ou testez les démos interactives intégrées.'
       ],
       blocks: [
-        { type: 'title', text: 'Hi, I’m Mina.' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Mina Ko' },
-        { type: 'topic', label: 'My projects', to: 'work' },
-        { type: 'fact', text: 'East London' },
-        { type: 'topic', label: 'Experience', to: 'years' },
-        { type: 'topic', label: 'Say hello', to: 'hello' },
+        { type: 'title', text: 'Ramzi.' },
+        { type: 'photo', src: 'art/avatar.png', alt: 'Ramzi Guedouar' },
+        { type: 'topic', label: 'Projets clés', to: 'work' },
+        { type: 'fact', text: 'Oran, Algérie' },
+        { type: 'topic', label: 'Parcours', to: 'years' },
+        { type: 'topic', label: 'Contact', to: 'hello' },
         { type: 'wave', f: 5 },
-        { type: 'fact', text: 'Bassist. Unhurried.' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p3.jpg', alt: 'Orange telephone cord' }
+        { type: 'fact', text: 'Forslog SARL' },
+        { type: 'photo', src: 'art/p3.jpg', alt: 'Câble télécom orange' }
       ]
     },
 
     about: {
       article: [
-        'The first piece of gear I ever took apart was a 1998 four-track cassette deck whose low notes drifted constantly.',
-        'At first I blamed my fretting hand. Then I tracked one held synth chord, lifted my fingers completely and heard the pitch sway by itself. I dabbed paint onto a plastic reel and watched its uneven spin.',
-        'After spending July tightening the rubber drive belt, the tuning finally locked in. Strangers to the quirk wouldn’t miss it, yet I did immediately. My earliest audio code added a subtle wobble knob back in.',
-        'That same deck still rests on a bracket above my monitor. I track practice sketches on it, and every few months its tiny drift stays in the mix.'
+        'Avant d’écrire des apps mobiles et des outils CLI en Rust, j’ai installé des baies réseau, des caméras CCTV IP et des standards télécoms sur le terrain à Oran.',
+        'Cette double casquette — matériel et logiciel — guide tout ce que je livre : une application de caisse doit tourner en magasin, un planning d’hôpital doit survivre hors ligne, un outil de sécurité doit être net.',
+        'Avec Forslog SARL (agréé Ministère de l’Intérieur Type 1 depuis avril 2016), j’accompagne des hôtels, entreprises et institutions publiques de la conception au SAV.',
+        'Côté code, j’ai publié des applications Flutter sur Google Play Store (1K+ téléchargements, 4,5★) et j’automatise mes builds Android & Windows via GitHub Actions.'
       ],
       blocks: [
-        { type: 'title', text: 'First teardown' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Pocket tape player' },
-        { type: 'fact', text: '1998 deck' },
-        { type: 'topic', label: 'Pocket Tape', to: 'tape' },
+        { type: 'title', text: 'Terrain & code' },
+        { type: 'photo', src: 'art/p3.jpg', alt: 'Câble et connecteur RF' },
+        { type: 'fact', text: '58 dépôts' },
+        { type: 'topic', label: 'GitHub', to: 'github' },
         { type: 'wave', f: 5 },
-        { type: 'topic', label: 'Recordings', to: 'off' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Mina Ko' },
-        { type: 'fact', text: 'Four tracks' },
-        { type: 'fact', text: 'East London' }
+        { type: 'topic', label: 'Hors écran', to: 'off' },
+        { type: 'photo', src: 'art/avatar.png', alt: 'Ramzi Guedouar' },
+        { type: 'fact', text: 'Depuis 2013' },
+        { type: 'fact', text: 'Bir El Djir' }
       ]
     },
 
     craft: {
       article: [
-        'At our first soundcheck I put one trigger in front of the drummer to see if she hits it effortlessly.',
-        'When scoping an instrument, I build the tightest loop from launch to sound. Load a patch, pick a voice and fire it twice. I wire live browser audio first before polishing panels, sliders or chrome.',
-        'Next I set the trackpad aside. I trace where keyboard focus moves, verify Space never double-fires a pad and check one-handed stop. Then I repeat everything while the viewport repaints a dense waveform.',
-        'Each sprint ends with a playable build, a brief note explaining our trade-offs and a script covering the trickiest edge case. That guard rail lets designers iterate without reviving old glitches.'
+        'Mon approche part toujours du besoin réel sur le terrain : zéro sur-ingénierie, un premier build exécutable vite, et un mode hors ligne pensé dès le schéma de données.',
+        'Offline-first & synchronisation|J’associe ObjectBox ODM et SQLite en local à Firebase Firestore ou Supabase pour le cloud temps réel, avec des règles de sécurité explicites.',
+        'CI/CD & multi-plateformes|Chaque projet clé vise Android (APK), Windows Desktop (installer) et le Web (GitHub Pages / PWA) grâce à des workflows GitHub Actions reproductibles.',
+        'Agents & automatisation|Avec android-cli-agent en Rust, je structure des commandes déterministes (--json, codes d’erreur stables, confirmations explicites) utilisables par humains et agents IA.'
       ],
       blocks: [
-        { type: 'title', text: 'One trigger.' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Pocket tape player' },
-        { type: 'topic', label: 'Try a beat', to: 'tape' },
-        { type: 'fact', text: 'Tab + Enter' },
-        { type: 'topic', label: 'Timing notes', to: 'notes' },
-        { type: 'topic', label: 'My tools', to: 'stack' },
+        { type: 'title', text: 'Méthode' },
+        { type: 'photo', src: 'art/p1.jpg', alt: 'Synthétiseur portable' },
+        { type: 'topic', label: 'Ma stack', to: 'stack' },
+        { type: 'fact', text: 'Offline-first' },
+        { type: 'topic', label: 'Notes tech', to: 'notes' },
+        { type: 'topic', label: 'Projets clés', to: 'work' },
         { type: 'wave', f: 5 },
-        { type: 'fact', text: 'At soundcheck' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Mina Ko' }
+        { type: 'fact', text: 'CI/CD Actions' },
+        { type: 'photo', src: 'art/avatar.png', alt: 'Ramzi Guedouar' }
       ]
     },
 
     tape: {
       article: [
-        'I wanted a pocket notebook for those brief moments between catching a groove on the street and losing it.',
-        'I built an eight-step sequencer that executes straight in the browser. Its default loop came from tapping a bike bell at a crossing. Pure sine tones handle playback, so audio starts instantly with zero sample fetches.',
-        'Try muting step four and lighting up step five. That nudges the pulse forward by an eighth note. Adjust the tempo mid-loop and follow the white bar gliding beneath the pads.',
-        'My early prototype drove sound off screen repaints, so any heavy layout frame tripped the rhythm. Separating the two clocks fixed it. Upcoming hits queue slightly early, while visual frames simply catch up cleanly.'
+        'Une parenthèse audio interactive héritée du studio de ce portfolio : un séquenceur huit pas qui tourne intégralement dans le navigateur via Web Audio.',
+        'Les sons sont des sinus purs synthétisés à la volée — aucun fichier externe, démarrage instantané. Coupez le pas 4 et activez le pas 5 pour décaler le groove d’une croche.',
+        'Modifiez le tempo en cours de lecture et observez la barre blanche glisser sous les pads. Comme dans mes outils temps réel, l’horloge audio reste séparée de l’affichage.',
+        'Côté GitHub, retrouvez aussi mes projets audio & média : Sound-Drop (TypeScript) et News (geo-podcasting multilingue).'
       ],
       blocks: [
         { type: 'title', text: 'Pocket Tape' },
         { type: 'control', kind: 'buttons' },
         { type: 'control', kind: 'play' },
         { type: 'stepper', kind: 'tempo' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Pocket tape player' },
-        { type: 'topic', label: 'How it works', to: 'notes' },
+        { type: 'photo', src: 'art/p1.jpg', alt: 'Synthétiseur portable' },
+        { type: 'topic', label: 'Comment ça marche', to: 'notes' },
         { type: 'fact', text: 'Web Audio' },
-        { type: 'topic', label: 'All projects', to: 'work' },
+        { type: 'topic', label: 'Projets clés', to: 'work' },
         { type: 'wave', f: 5 }
       ]
     },
 
     wave: {
       article: [
-        'A track preview needed to sit beside a song title on a phone, yet plotting every sample formed one solid block.',
-        'For this sketch I replaced recorded audio with a predictable formula. Each of the 52 bars samples a fast sine multiplied against a slower cosine, using absolute values so every bar mirrors cleanly from centre.',
-        'Raise the cycle count. The rapid ripples pack tighter across the strip while the wide envelope trough holds steady from the slower wave.',
-        'This remains a visual study. Inside a real audio editor I’d retain the loudest peak per slice, because sampling a single instant can skip a sharp snare transient between adjacent bars.'
+        'Signal est un banc d’essai visuel de 52 barres SVG pilotées par une formule paramétrique : un sinus rapide modulé par un cosinus plus lent.',
+        'Augmentez le nombre de cycles pour resserrer les ondulations tout en conservant l’enveloppe globale. Chaque barre est calculée proprement sans recharger le DOM.',
+        'Dans un véritable éditeur audio, je conserverais la crête maximale par tranche pour ne manquer aucune transitoire brève entre deux échantillons.'
       ],
       blocks: [
         { type: 'title', text: 'Signal' },
         { type: 'control', kind: 'signal' },
         { type: 'stepper', kind: 'cycles' },
-        { type: 'fact', text: '52 bars' },
-        { type: 'topic', label: 'All projects', to: 'work' },
+        { type: 'fact', text: '52 barres' },
+        { type: 'topic', label: 'Projets clés', to: 'work' },
         { type: 'topic', label: 'Kickflip', to: 'skate' },
         { type: 'code', text: 'sin(x × cycles)' },
         { type: 'topic', label: 'Pocket Tape', to: 'tape' },
-        { type: 'fact', text: 'SVG' }
+        { type: 'fact', text: 'SVG live' }
       ]
     },
 
     work: {
       article: [
-        'Three focused browser experiments I designed and coded to settle real questions from larger client builds.',
-        'Pocket Tape · 2026|Can a web sequencer hold steady groove while the UI stays busy? Edit the beat live, then open the timing note for the clock design.',
-        'Kickflip · 2025|Why does a brief transition still feel sluggish? I let a skateboard land one identical arc three ways so designers could judge the final frames.',
-        'Signal · 2024|How much audio detail survives inside a slim mobile strip? I distilled two intersecting waves into 52 crisp bars and exposed the sampling rule.'
+        'Six projets phares sélectionnés parmi mes 58 dépôts publics sur github.com/Connacri.',
+        'LotusDate · Rust · 2026|Application de rencontre P2P sans serveur ni tiers : chat éphémère Double Ratchet en RAM, découverte DHT par geohash, WebRTC (<300 ms) et mode hors ligne Wi-Fi Direct via rust-libp2p, libsodium et Tauri v2.',
+        'MultiProjects · Dart · 2026|Medical Staff Planning : gestion et planification du personnel hospitalier (Flutter, ObjectBox, Provider, Material 3), distribué en APK Android et installateur Windows (v2.0.0-rc.1.281).',
+        'MARKETPOS · TypeScript · 2026|POS Module Pro : caisse enregistreuse, stocks, facturation et synchro cloud multi-postes (React 19, TypeScript, Vite 6, Tailwind v4).',
+        'android-cli-agent · Rust · 2026|CLI native pour agents IA et développeurs : inspecter et automatiser Android via ADB (USB/Wi-Fi, enveloppe --json, codes d’erreur stables).',
+        'CargoLink & Pulseclub · 2026|CargoLink (Dart) relie micro-importateurs et acheteurs ; Pulseclub (React 19 + Firebase Enterprise PWA) gère des clubs multidisciplinaires hors ligne.'
       ],
       blocks: [
-        { type: 'title', text: 'Selected work' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Pocket tape player' },
-        { type: 'topic', label: 'Pocket Tape', to: 'tape' },
-        { type: 'topic', label: 'Kickflip', to: 'skate' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p2.jpg', alt: 'Skater mid-jump' },
-        { type: 'topic', label: 'Signal', to: 'wave' },
-        { type: 'wave', f: 5 },
-        { type: 'fact', text: '2024–26' },
-        { type: 'topic', label: 'Contact', to: 'hello' }
+        { type: 'title', text: 'Projets clés' },
+        { type: 'external', label: 'LotusDate', href: 'https://github.com/Connacri/LotusDate' },
+        { type: 'external', label: 'MultiProjects', href: 'https://github.com/Connacri/MultiProjects' },
+        { type: 'external', label: 'MARKETPOS', href: 'https://connacri.github.io/MARKETPOS/' },
+        { type: 'external', label: 'android-cli', href: 'https://github.com/Connacri/android-cli-agent' },
+        { type: 'external', label: 'CargoLink', href: 'https://connacri.github.io/CargoLink/' },
+        { type: 'external', label: 'Pulseclub', href: 'https://connacri.github.io/Pulseclub/' },
+        { type: 'external', label: 'AnatomyZ', href: 'https://connacri.github.io/AnatomyZ/' },
+        { type: 'topic', label: 'GitHub live', to: 'github' }
       ]
     },
 
     skate: {
       article: [
-        'A designer and I kept trimming an animation’s duration, yet the object still felt sluggish on impact.',
-        'I built this motion sketch so we could isolate what snappy meant. Every jump spends exactly 480 milliseconds aloft; only the energy surviving touchdown varies.',
-        'Compare the soft setting against the firm one while watching the wheels meet the line. A decaying sine sets each rebound, and damping controls how quickly that remaining bounce dies out.',
-        'Keeping the full flight arc while trimming the extra rebound gave the landing real weight and clarity without rushing the airborne spin we already liked.'
+        'Une étude de mouvement interactive : chaque saut reste exactement 480 millisecondes en l’air ; seule l’énergie conservée à l’impact varie selon l’amortissement.',
+        'Comparez Souple, Moyen et Ferme pour voir comment une exponentielle décroissante transforme la sensation de poids sans changer la durée de vol.',
+        'C’est le même principe d’animation calibrée que j’applique aux transitions tactiles dans mes interfaces Flutter et React.'
       ],
       blocks: [
         { type: 'title', text: 'Kickflip' },
         { type: 'control', kind: 'board' },
         { type: 'control', kind: 'jump' },
         { type: 'control', kind: 'landings' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p2.jpg', alt: 'Skater mid-jump' },
-        { type: 'topic', label: 'Read the note', to: 'spring' },
+        { type: 'photo', src: 'art/p2.jpg', alt: 'Architecture géométrique à Oran' },
+        { type: 'topic', label: 'Lire la note', to: 'spring' },
         { type: 'fact', text: '480 ms' },
-        { type: 'topic', label: 'All projects', to: 'work' },
+        { type: 'topic', label: 'Projets clés', to: 'work' },
         { type: 'code', text: 'exp(−d × t)' }
       ]
     },
 
     stack: {
       article: [
-        'These shares reflect a typical month shipping a rehearsal sampler. The split shifts depending on which layer needs attention next.',
-        'TypeScript · 45%|I define pad routing, key bindings and session mutations together so pointer clicks and keyboard shortcuts always share one code path.',
-        'Rust · 30%|I write core sample slicing and DSP routines in Rust for fast unit tests, then expose a narrow WebAssembly bridge to the browser.',
-        'CSS · 15% and Python · 10%|CSS drives fluid pad geometry and unmistakable focus rings. Small Python scripts synthesize reference tones so I can verify drawn peak positions.'
+        'Répartition calculée directement sur mes 51 dépôts publics propres (hors forks) hébergés sur github.com/Connacri.',
+        'Dart / Flutter · 46%|21 dépôts propres (50% du volume de code des 22 projets actifs). Applications Android, Windows et Web avec ObjectBox ODM, Provider et Material 3.',
+        'TypeScript · 33%|15 dépôts propres (38,5% en octets). React 19, Vite, Tailwind v4, PWA hors ligne, outils métier (MARKETPOS, Pulseclub, AutoPost Studio, CCTV-Autorisation).',
+        'HTML / JS · 15% et Rust / Python · 6%|Interfaces web légères, automatisation et deux projets système majeurs en Rust : LotusDate (P2P chiffré) et android-cli-agent (ADB agent-native).'
       ],
       blocks: [
-        { type: 'title', text: 'My stack' },
-        { type: 'meter', value: 45, label: 'TypeScript' },
-        { type: 'meter', value: 30, label: 'Rust' },
-        { type: 'meter', value: 15, label: 'CSS' },
-        { type: 'meter', value: 10, label: 'Python' },
+        { type: 'title', text: 'Ma stack' },
+        { type: 'meter', value: 46, label: 'Dart / Flutter' },
+        { type: 'meter', value: 33, label: 'TypeScript' },
+        { type: 'meter', value: 15, label: 'HTML & JS' },
+        { type: 'meter', value: 6, label: 'Rust & Python' },
         { type: 'topic', label: 'GitHub', to: 'github' },
-        { type: 'topic', label: 'My projects', to: 'work' },
+        { type: 'topic', label: 'Projets clés', to: 'work' },
         { type: 'wave', f: 5 },
-        { type: 'fact', text: 'One month' }
+        { type: 'fact', text: '51 projets' }
       ]
     },
 
     notes: {
       article: [
-        'Steady beats in a browser',
-        'At 120 beats per minute an eighth note spans 125 milliseconds. I wired a standard timer to fire each tone, and it sounded effortless until I dragged the window.',
-        'Main-thread timers queue behind layout work, so notes arrived late. Highlighting a pad and triggering sound inside the same callback made both appear locked together even as the groove visibly stumbled.',
-        'Pocket Tape polls every 25 milliseconds and checks the hardware audio clock for events due within 110 milliseconds. Sound schedules with sample accuracy while the visual highlight updates on the next free frame.',
-        'Why cap lookahead at 110? A wider window survives heavier stalls, yet locks in extra beats before a player can flip a pad. Live edits should respond right away.'
+        'Rythme stable dans le navigateur',
+        'À 120 battements par minute, une croche dure 125 millisecondes. Un simple timer JavaScript dérive dès que la page redessine un élément ou que la fenêtre est déplacée.',
+        'Pocket Tape interroge le moteur toutes les 25 ms et consulte l’horloge matérielle Web Audio avec une fenêtre d’avance de 110 ms : le son reste précis à l’échantillon près pendant que le visuel suit au prochain frame libre.',
+        'Même règle pour mes apps métier offline-first : ne jamais bloquer le retour utilisateur sur le thread principal ni sur une requête réseau incertaine.'
       ],
       blocks: [
-        { type: 'title', text: 'Steady beats' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Pocket tape player' },
+        { type: 'title', text: 'Temps réel' },
+        { type: 'photo', src: 'art/p1.jpg', alt: 'Synthétiseur portable' },
         { type: 'fact', text: '125 ms' },
-        { type: 'topic', label: 'Play it', to: 'tape' },
+        { type: 'topic', label: 'Tester', to: 'tape' },
         { type: 'wave', f: 5 },
-        { type: 'topic', label: 'Next note', to: 'spring' },
-        { type: 'fact', text: '120 bpm' },
+        { type: 'topic', label: 'Note 02', to: 'spring' },
+        { type: 'fact', text: '110 ms avance' },
         { type: 'fact', text: '01 / 02' },
-        { type: 'topic', label: 'Projects', to: 'work' }
+        { type: 'topic', label: 'Projets', to: 'work' }
       ]
     },
 
     spring: {
       article: [
-        'When a fast bounce feels right?',
-        'I once measured jump speed from liftoff to the final resting frame. A skater testing my demo tapped a much earlier moment: the wheels had already landed while the motion lingered.',
-        'I split the curve right at touchdown. Half a sine arc guides the board through the air; on impact a second timer starts at zero and scales rebound height by exponential decay.',
-        'Soft and firm modes share identical spacing between bounces. Only the visible height of the second hop changes. Raise damping far enough and the trailing tremor nearly vanishes.',
-        'Now we audition landing weights side by side before cutting flight duration, giving the designer one clean dial to judge.'
+        'Amorti net & architecture hors ligne',
+        'Dans Kickflip, la courbe est scindée à l’atterrissage : un demi-sinus en l’air, puis une décroissance exponentielle après impact. Régler l’amorti donne immédiatement un ressenti ferme sans raccourcir le vol.',
+        'En architecture logicielle, j’applique la même séparation franche : dans android-cli-agent, chaque commande retourne une enveloppe JSON uniforme et des codes d’erreur stables (E_DEVICE_OFFLINE, E_CONFIRM_DECLINED) avec porte de confirmation humaine avant toute action destructive.',
+        'Et dans LotusDate, aucune dépendance à un serveur central : l’état éphémère vit en RAM et la découverte passe par geohash sur DHT.'
       ],
       blocks: [
-        { type: 'title', text: 'Clean landing' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p2.jpg', alt: 'Skater mid-jump' },
+        { type: 'title', text: 'Amorti & P2P' },
+        { type: 'photo', src: 'art/p2.jpg', alt: 'Architecture moderne Oran' },
         { type: 'fact', text: '480 ms' },
-        { type: 'topic', label: 'Try it', to: 'skate' },
+        { type: 'topic', label: 'Essayer', to: 'skate' },
         { type: 'code', text: 'exp(−d × t)' },
-        { type: 'topic', label: 'First note', to: 'notes' },
+        { type: 'topic', label: 'Note 01', to: 'notes' },
         { type: 'fact', text: '02 / 02' },
-        { type: 'topic', label: 'Projects', to: 'work' },
+        { type: 'topic', label: 'Projets', to: 'work' },
         { type: 'wave', f: 5 }
       ]
     },
 
     github: {
       article: [
-        'Three open-source libraries I consult regularly whenever I’m engineering browser audio or interactive tools.',
-        'Tone.js|I inspect its transport internals whenever I’m reasoning about musical scheduling. Pocket Tape calls the native Web Audio clock directly so its eight-step source stays tiny.',
-        'wasm-bindgen|My go-to reference for passing audio slices between Rust and JavaScript cleanly, especially checking where memory copies happen.',
-        'TypeScript|I rely on strict discriminated unions so every session command has an explicit handler. Links here go straight to each project’s upstream repository.'
+        'Dépôts open-source et applications actives sur github.com/Connacri — 58 dépôts publics, actif depuis décembre 2021.',
+        'Parmi mes projets récemment mis à jour : Pulseclub (multi-clubs PWA), LotusDate (P2P Rust), android-cli-agent (CLI ADB), Appointment, Sound-Drop et CCTV-Autorisation.',
+        'Les liens ci-contre interrogent l’API publique GitHub en direct et basculent automatiquement sur ma sélection phare si la limite d’appels est atteinte.'
       ],
       blocks: [
-        { type: 'title', text: 'Open source' },
-        { type: 'external', label: 'Tone.js', href: 'https://github.com/Tonejs/Tone.js' },
-        { type: 'wave', f: 5 },
-        { type: 'external', label: 'wasm-bindgen', href: 'https://github.com/wasm-bindgen/wasm-bindgen' },
-        { type: 'external', label: 'TypeScript', href: 'https://github.com/microsoft/TypeScript' },
-        { type: 'topic', label: 'My stack', to: 'stack' },
-        { type: 'topic', label: 'Projects', to: 'work' },
-        { type: 'fact', text: 'WASM' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Pocket tape player' }
+        { type: 'title', text: 'GitHub' },
+        { type: 'external', label: 'LotusDate', href: 'https://github.com/Connacri/LotusDate' },
+        { type: 'external', label: 'MultiProjects', href: 'https://github.com/Connacri/MultiProjects' },
+        { type: 'external', label: 'android-cli-agent', href: 'https://github.com/Connacri/android-cli-agent' },
+        { type: 'topic', label: 'Ma stack', to: 'stack' },
+        { type: 'topic', label: 'Projets clés', to: 'work' },
+        { type: 'fact', text: '58 dépôts' },
+        { type: 'photo', src: 'art/avatar.png', alt: 'Ramzi Guedouar' },
+        { type: 'fact', text: 'Oran, DZ' }
       ],
       configured: {
         article: [
-          'The three public repositories I pushed to most recently.',
-          'Each card opens the live code on GitHub, complete with architecture notes and a local command so you can run the build yourself.',
-          'For interactive demos right here, open Selected work. The timing note breaks down Pocket Tape’s dual clocks, and the motion note details Kickflip’s landing decay.'
+          'Mes dépôts publics mis à jour le plus récemment sur github.com/Connacri (58 dépôts publics · 51 projets propres · 8 abonnés).',
+          'Chaque carte ouvre directement le code source sur GitHub. Explorez aussi Projets clés pour accéder aux applications déployées sur GitHub Pages et Firebase.',
+          'Stack dominante : Dart / Flutter, TypeScript (React 19, Vite, PWA), Rust (Tauri v2, libp2p, ADB CLI), Firebase Firestore, Supabase et ObjectBox.'
         ],
         blocks: [
           { type: 'title', text: 'GitHub' },
           { type: 'repos' },
           { type: 'wave', f: 5 },
-          { type: 'topic', label: 'My stack', to: 'stack' },
-          { type: 'topic', label: 'My projects', to: 'work' },
+          { type: 'topic', label: 'Ma stack', to: 'stack' },
+          { type: 'topic', label: 'Projets clés', to: 'work' },
           { type: 'topic', label: 'Contact', to: 'hello' },
-          { type: 'fact', text: 'Source code' },
-          { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Mina Ko' },
-          { type: 'fact', text: 'London' }
+          { type: 'fact', text: '58 dépôts' },
+          { type: 'photo', src: 'art/avatar.png', alt: 'Ramzi Guedouar' },
+          { type: 'fact', text: 'Oran, DZ' }
         ]
       }
     },
 
     years: {
       article: [
-        'Five years crafting browser tools for musicians—first inside a product studio, and now working independently.',
-        '2024–26 · Independent engineer|A practice studio kept dropping Wi-Fi mid-session. I engineered an offline-first sampler owning IndexedDB persistence, tactile pads and Web Audio timing. Our release check was blunt: pull the cable, reload the tab and keep playing.',
-        '2021–24 · Front-end engineer|I built multi-track waveform editors and synchronised listening rooms, partnering with designers so players could bracket loops by keyboard and share exact timestamps live.',
-        'Next, I’d love to help shape an audio tool or creative editor from rough interaction sketch through launch.'
+        'Dix-huit ans à la croisée des systèmes électroniques, des télécoms et du logiciel métier à Oran.',
+        '2013–26 · Fondateur & Gérant — Forslog SARL|Ingénierie Cybernétique et Technologies Avancées (Oran). Agréé Ministère de l’Intérieur Type 1 (avril 2016) : CCTV IP/HD, contrôle d’accès, serrures hôtelières RFID, PABX/IPBX, visiophones et développement Flutter/Dart, Windows & Web.',
+        '2008–11 · Spécialiste Web, CCTV IP & Contrôle d’Accès — ECRN|Développement d’applications web internes, supervision CCTV IP, contrôle d’accès (badges, biométrie, portiques) et administration réseau à Oran.',
+        '2021–26 · Open source & apps produit|58 dépôts publics sur GitHub (@Connacri), applications publiées sur Google Play Store (1K+ téléchargements, 4,5★) et outils web déployés en continu.'
       ],
       blocks: [
-        { type: 'title', text: '21—26' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Mina Ko' },
-        { type: 'fact', text: 'Independent' },
-        { type: 'topic', label: 'My work', to: 'work' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Pocket tape player' },
-        { type: 'topic', label: 'Get in touch', to: 'hello' },
-        { type: 'fact', text: 'London, UK' },
-        { type: 'topic', label: 'My stack', to: 'stack' },
+        { type: 'title', text: '08—26' },
+        { type: 'photo', src: 'art/avatar.png', alt: 'Ramzi Guedouar' },
+        { type: 'fact', text: 'Forslog SARL' },
+        { type: 'topic', label: 'Projets clés', to: 'work' },
+        { type: 'photo', src: 'art/p2.jpg', alt: 'Oran' },
+        { type: 'topic', label: 'Me contacter', to: 'hello' },
+        { type: 'fact', text: 'Oran, Algérie' },
+        { type: 'topic', label: 'Ma stack', to: 'stack' },
         { type: 'wave', f: 5 }
       ]
     },
 
     off: {
       article: [
-        'On the night bus home I jot down street sounds worth sampling, though the sharpest moments usually vanish before I return.',
-        'Monday · Mare Street|A double-decker rolled across a rattling iron grate—first a muted thud, then a crisp metallic snap. I waited for the next bus and caught both hits.',
-        'Wednesday · A telephone cord|I pressed one end against my bass guitar body and flicked the orange coils with a pencil. The pickup captured a long springy shimmer invisible to bare ears.',
-        'Friday · Three bicycle bells|I tapped their uneven rhythm into Pocket Tape on the ride home. The synth plays pure sines, yet that pause before the third ring matches my memory.'
+        'Loin de l’éditeur de code, mes projets prennent racine dans l’équipement concret et les réalités locales algériennes.',
+        'Sécurité & CCTV|Conception, importation, installation et maintenance de systèmes CCTV IP/HD, contrôle d’accès et serrures RFID pour hôtels et entreprises.',
+        'Outils locaux utiles|jaradp (Journal Officiel Algérie), CCTV-Autorisation (dossier réglementaire DRAG en arabe pour les 69 wilayas) et CargoLink (mise en relation micro-importation).',
+        'Exploration système|Expérimentations sur ESP8266/NodeMCU (OS-Access-Control), automatisation Android via ADB (android-cli-agent) et réseaux P2P chiffrés.'
       ],
       blocks: [
-        { type: 'title', text: 'After hours' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p3.jpg', alt: 'Orange telephone cord' },
-        { type: 'fact', text: 'Mare Street' },
-        { type: 'topic', label: 'Play the loop', to: 'tape' },
+        { type: 'title', text: 'Terrain' },
+        { type: 'photo', src: 'art/p3.jpg', alt: 'Câble télécom orange' },
+        { type: 'fact', text: '69 wilayas' },
+        { type: 'topic', label: 'CCTV-DRAG', to: 'work' },
         { type: 'wave', f: 5 },
-        { type: 'topic', label: 'First teardown', to: 'about' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg', alt: 'Pocket tape player' },
-        { type: 'fact', text: 'East London' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Mina Ko' }
+        { type: 'topic', label: 'À propos', to: 'about' },
+        { type: 'photo', src: 'art/p1.jpg', alt: 'Synthétiseur portable' },
+        { type: 'fact', text: 'RFID & IPBX' },
+        { type: 'photo', src: 'art/avatar.png', alt: 'Ramzi Guedouar' }
       ]
     },
 
     hello: {
       article: [
-        'Tell me what someone needs to play or build, and where the interface slows them down.',
-        'A helpful opening note might read “Our drummer can trigger loops with a mouse, yet she needs both hands free. Could we prototype foot-switch support before May rehearsals?”',
-        'Mention your target devices or browsers, who else is on the team and any launch window. Sharing a rough prototype or budget range helps me outline a practical first step.',
-        'I’m based in London and available for focused prototypes as well as longer engineering partnerships.'
+        'Parlez-moi de votre projet : application mobile Flutter, outil métier POS/hospitalier, plateforme web PWA ou système sécurité & télécoms.',
+        'Précisez les plateformes visées (Android, Windows, Web), vos contraintes hors ligne ou matérielles et l’échéance souhaitée.',
+        'Basé à Bir El Djir, Oran (Algérie) — disponible via Forslog SARL pour des prototypes ciblés comme pour des développements complets.',
+        'E-mail direct : ramzi.guedouar@gmail.com · GitHub : github.com/Connacri · CV : connacri.github.io/CV.'
       ],
       blocks: [
-        { type: 'title', text: 'Say hello' },
+        { type: 'title', text: 'Contact' },
         { type: 'field', kind: 'email' },
         { type: 'field', kind: 'message' },
         { type: 'submit' },
         { type: 'status' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p3.jpg', alt: 'Orange telephone cord' },
-        { type: 'fact', text: 'London, UK' },
-        { type: 'photo', src: 'https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg', alt: 'Mina Ko' },
+        { type: 'external', label: 'Voir le CV', href: 'https://connacri.github.io/CV' },
+        { type: 'fact', text: 'Oran, Algérie' },
+        { type: 'photo', src: 'art/avatar.png', alt: 'Ramzi Guedouar' },
         { type: 'wave', f: 5 }
       ]
     }

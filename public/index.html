@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Developer / Software Engineer Portfolio</title>
-  <meta name="description" content="Browse Mina Ko’s interactive portfolio of browser instruments, motion studies and audio code. Trigger an eight-step beat, tune a bounce and shape waveforms.">
+  <title>Ramzi Guedouar — Portfolio · Forslog SARL</title>
+  <meta name="description" content="Portfolio interactif de S.M. Ramzi Guedouar (Connacri) — Fondateur de Forslog SARL à Oran. 58 dépôts GitHub en Flutter/Dart, TypeScript et Rust, solutions métier, P2P, sécurité CCTV et démos live.">
   <meta name="theme-color" content="#FF92CB">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preload" href="fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -15,52 +15,63 @@
     "@type": "ProfilePage",
     "mainEntity": {
       "@type": "Person",
-      "name": "Mina Ko",
-      "jobTitle": "Software engineer",
-      "knowsAbout": ["Web Audio", "Rust", "TypeScript", "Motion design"]
+      "name": "S.M. Ramzi Guedouar",
+      "alternateName": "Connacri",
+      "jobTitle": "Fondateur & Gérant — Forslog SARL | Développeur Flutter, TypeScript & Rust",
+      "url": "https://github.com/Connacri",
+      "sameAs": [
+        "https://github.com/Connacri",
+        "https://connacri.github.io/CV"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Oran",
+        "addressCountry": "DZ"
+      },
+      "knowsAbout": ["Flutter", "Dart", "TypeScript", "Rust", "Firebase Firestore", "Supabase", "ObjectBox", "WebRTC", "CCTV & Télécoms"]
     }
   }
   </script>
 </head>
 <body>
-  <main class="wall grid-layer" id="wall" aria-label="Portfolio. Choose any panel to turn it over.">
+  <main class="wall grid-layer" id="wall" aria-label="Portfolio de Ramzi Guedouar. Choisissez une tuile pour la retourner.">
     <div class="col col-1">
-      <h1 class="h1-wrap"><button type="button" class="tile tile--pink tile--intro" data-i="0" data-topic="intro" data-area="name" aria-label="Mina Ko, introduction">
-        <span class="meta"><span>London, UK</span><time class="clock" id="london-clock">00:00</time></span>
-        <span class="big intro-big">MINA<br>KO<span class="burst" aria-hidden="true"></span></span>
-        <span class="hint">Tap any tile to flip it</span>
+      <h1 class="h1-wrap"><button type="button" class="tile tile--pink tile--intro" data-i="0" data-topic="intro" data-area="name" aria-label="Ramzi Guedouar, présentation">
+        <span class="meta"><span>Oran, DZ</span><time class="clock" id="london-clock">00:00</time></span>
+        <span class="big intro-big">RAMZI<span class="burst" aria-hidden="true"></span><br>GUEDOUAR</span>
+        <span class="hint">Touchez une tuile</span>
       </button></h1>
-      <button type="button" class="tile tile--photo tile--about" data-i="1" data-topic="about" data-area="face" aria-label="About Mina">
-        <img src="https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p0.jpg" alt="Mina in round glasses, smiling">
+      <button type="button" class="tile tile--photo tile--about" data-i="1" data-topic="about" data-area="face" aria-label="À propos de Ramzi Guedouar et Forslog SARL">
+        <img src="art/avatar.png" alt="Portrait illustré de Ramzi Guedouar (Connacri)">
       </button>
     </div>
 
     <div class="col col-2">
-      <button type="button" class="tile tile--paper tile--craft" data-i="2" data-topic="craft" data-area="craft" aria-label="My work as a software engineer">
-        <span>Software<br>engineer<br>shaping<br>tools in<br>sound &amp;<br>motion.</span>
+      <button type="button" class="tile tile--paper tile--craft" data-i="2" data-topic="craft" data-area="craft" aria-label="Mon métier et mon approche technique">
+        <span>Flutter,<br>TypeScript<br>&amp; Rust.<br>Outils<br>métier &amp;<br>systèmes.</span>
       </button>
-      <button type="button" class="tile tile--photo tile--tape" data-i="3" data-topic="tape" data-area="tape" aria-label="Play Pocket Tape, an eight-step synth">
-        <img src="https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p1.jpg" alt="Red portable cassette player">
+      <button type="button" class="tile tile--photo tile--tape" data-i="3" data-topic="tape" data-area="tape" aria-label="Ouvrir Pocket Tape, synthétiseur 8 pas">
+        <img src="art/p1.jpg" alt="Synthétiseur portable rouge et cassette audio">
       </button>
-      <button type="button" class="tile tile--orange tile--wave" data-i="4" data-topic="wave" data-area="wave" aria-label="Live waveform demo">
+      <button type="button" class="tile tile--orange tile--wave" data-i="4" data-topic="wave" data-area="wave" aria-label="Démo interactive de forme d’onde">
         <svg class="waveform" id="home-waveform" viewBox="0 0 240 78" preserveAspectRatio="none" aria-hidden="true"></svg>
-        <span>Live demos</span>
+        <span>Démos live</span>
       </button>
     </div>
 
     <div class="col col-3">
-      <button type="button" class="tile tile--blue tile--work" data-i="5" data-topic="work" data-area="work" aria-label="Selected work, three projects">
+      <button type="button" class="tile tile--blue tile--work" data-i="5" data-topic="work" data-area="work" aria-label="Projets clés, 58 dépôts publics sur GitHub">
         <span class="cut" aria-hidden="true"></span>
-        <span class="meta work-meta"><span>Projects</span><span class="circle">03</span></span>
-        <span class="big work-big">SELECTED<br>WORK</span>
+        <span class="meta work-meta"><span>GitHub</span><span class="circle">58</span></span>
+        <span class="big work-big">PROJETS<br>CLÉS</span>
       </button>
-      <button type="button" class="tile tile--photo tile--skate" data-i="6" data-topic="skate" data-area="skate" aria-label="Play Kickflip, a motion experiment">
-        <img src="https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p2.jpg" alt="Street skater frozen in mid-air">
+      <button type="button" class="tile tile--photo tile--skate" data-i="6" data-topic="skate" data-area="skate" aria-label="Ouvrir Kickflip, étude physique d’amorti">
+        <img src="art/p2.jpg" alt="Architecture moderniste ensoleillée à Oran, ombres bleues et rambarde orange">
       </button>
     </div>
 
     <div class="col col-4">
-      <button type="button" class="tile tile--green tile--stack" data-i="7" data-topic="stack" data-area="stack" aria-label="My technology stack">
+      <button type="button" class="tile tile--green tile--stack" data-i="7" data-topic="stack" data-area="stack" aria-label="Ma stack technique GitHub">
         <span class="symbol" aria-hidden="true">
           <svg viewBox="0 0 220 104" fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="butt" stroke-linejoin="miter">
             <path d="M68 11L14 52L68 93"/>
@@ -70,28 +81,28 @@
         </span>
         <span>Stack</span>
       </button>
-      <button type="button" class="tile tile--paper tile--notes" data-i="8" data-topic="notes" data-area="notes" aria-label="Engineering notes, two posts">
+      <button type="button" class="tile tile--paper tile--notes" data-i="8" data-topic="notes" data-area="notes" aria-label="Notes techniques, deux articles">
         <span class="notes-head">Notes</span>
-        <span class="entry"><span class="num">01</span><span>Steady beats<br>in a browser</span></span>
-        <span class="entry"><span class="num">02</span><span>When a fast<br>bounce feels<br>right?</span></span>
+        <span class="entry"><span class="num">01</span><span>Rythme stable<br>dans le navigateur</span></span>
+        <span class="entry"><span class="num">02</span><span>Amorti net &amp;<br>architecture<br>hors ligne</span></span>
       </button>
-      <button type="button" class="tile tile--pink tile--github" data-i="9" data-topic="github" data-area="git" aria-label="GitHub">
+      <button type="button" class="tile tile--pink tile--github" data-i="9" data-topic="github" data-area="git" aria-label="Dépôts GitHub de Connacri">
         <span>GitHub</span>
         <span class="barcode" aria-hidden="true"></span>
       </button>
     </div>
 
     <div class="col col-5">
-      <button type="button" class="tile tile--orange tile--years" data-i="10" data-topic="years" data-area="years" aria-label="Experience, 2021 to 2026">
-        <span class="big years-big"><span>21</span><span class="rule" aria-hidden="true"></span><span>26</span></span>
-        <span>Experience</span>
+      <button type="button" class="tile tile--orange tile--years" data-i="10" data-topic="years" data-area="years" aria-label="Parcours, de 2008 à 2026">
+        <span class="big years-big"><span>08</span><span class="rule" aria-hidden="true"></span><span>26</span></span>
+        <span>Parcours</span>
       </button>
-      <button type="button" class="tile tile--photo tile--off" data-i="11" data-topic="off" data-area="off" aria-label="Off the clock, field recordings">
-        <img src="https://www.gstatic.com/aistudio/starter-apps/assets/software-engineer-portfolio/p3.jpg" alt="Coiled orange phone cord on pink">
+      <button type="button" class="tile tile--photo tile--off" data-i="11" data-topic="off" data-area="off" aria-label="Hors écran, sécurité CCTV, télécoms et terrain">
+        <img src="art/p3.jpg" alt="Câble télécom orange enroulé avec connecteur RF sur fond rose">
       </button>
-      <button type="button" class="tile tile--blue tile--hello" data-i="12" data-topic="hello" data-area="hello" aria-label="Say hello, contact form">
-        <span class="big hello-big">SAY<br>HELLO.</span>
-        <span class="meta">Open for new projects</span>
+      <button type="button" class="tile tile--blue tile--hello" data-i="12" data-topic="hello" data-area="hello" aria-label="Me contacter, formulaire e-mail">
+        <span class="big hello-big">DISONS<br>BONJOUR.</span>
+        <span class="meta">Forslog SARL · Oran</span>
       </button>
     </div>
   </main>
